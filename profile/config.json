@@ -1,0 +1,246 @@
+{
+  "username": "frat-karatasoglu",
+  "fullName": "Fırat Karataşoğlu",
+  "name": "FIRAT",
+  "role": "Full-stack developer and AI engineer",
+  "location": "Türkiye, open to remote work",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "type": "feat",
+      "text": "FK POS restaurant edition: tables, QR menu",
+      "date": "Dec 2026"
+    },
+    {
+      "type": "feat",
+      "text": "AI assistant in FK POS, owner approves price changes",
+      "date": "Oct 2026"
+    },
+    {
+      "type": "start",
+      "text": "MSc in Artificial Intelligence at ITMO University",
+      "date": "Sep 2026"
+    },
+    {
+      "type": "ship",
+      "text": "TZ-Reviewer for an MTS/NET case, AI Product Hack 2026",
+      "date": "Sep 2026"
+    },
+    {
+      "type": "release",
+      "text": "FK POS in daily use at 5 businesses",
+      "date": "Aug 2026"
+    },
+    {
+      "type": "join",
+      "text": "Google AI & Technology Academy, 1,500 of 31,700 picked",
+      "date": "Dec 2025"
+    },
+    {
+      "type": "init",
+      "text": "frontend internship at VK, Moscow",
+      "date": "Jun 2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "siFastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Rust",
+      "icon": "siRust"
+    },
+    {
+      "name": "Tauri",
+      "icon": "siTauri"
+    },
+    {
+      "name": "LangChain",
+      "icon": "siLangchain"
+    },
+    {
+      "name": "Gemini",
+      "icon": "siGooglegemini"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "siScikitlearn"
+    },
+    {
+      "name": ".NET",
+      "icon": "siDotnet"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    }
+  ],
+  "stats": [
+    "commits",
+    "pullRequests",
+    "issues",
+    "stars",
+    "repos",
+    "activeDays",
+    "languages"
+  ],
+  "languages": {
+    "exclude": [
+      "Jupyter Notebook"
+    ],
+    "includeForks": [
+      "tz-reviewer",
+      "MyAiTripPlanner"
+    ]
+  },
+  "projects": [
+    {
+      "name": "FK POS",
+      "url": "https://github.com/frat-karatasoglu/fk-pos",
+      "text": "My own commercial product. Offline-first point of sale that keeps selling with no connection and drives scanners, scales and printers.",
+      "language": "TypeScript",
+      "color": "#3178C6",
+      "tags": [
+        "Tauri",
+        "Rust",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "Koopilot",
+      "url": "https://github.com/frat-karatasoglu/koopilot",
+      "text": "Multi-tenant operations platform for small businesses, with an assistant that reads role-scoped data before every LLM call.",
+      "language": "TypeScript",
+      "color": "#3178C6",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "OpenAI"
+      ]
+    },
+    {
+      "name": "TZ-Reviewer",
+      "url": "https://github.com/frat-karatasoglu/tz-reviewer",
+      "text": "AI pre-review of technical specifications. Template checks plus LLM analysis, every finding tied to a quote.",
+      "language": "Python",
+      "color": "#3572A5",
+      "tags": [
+        "Streamlit",
+        "Gemini"
+      ]
+    },
+    {
+      "name": "AI Trip Planner",
+      "url": "https://github.com/frat-karatasoglu/MyAiTripPlanner",
+      "text": "Route planner with an LLM. Every place the model suggests is checked against Mapbox, so invented ones never show up.",
+      "language": "TypeScript",
+      "color": "#3178C6",
+      "tags": [
+        "FastAPI",
+        "Mapbox"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "icon": "globe",
+      "url": "https://firatkaratasoglu.is-a.dev/"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "in",
+      "url": "https://www.linkedin.com/in/frat-karatasoglu/"
+    },
+    {
+      "name": "Telegram",
+      "icon": "siTelegram",
+      "url": "https://t.me/frat_karatasoglu"
+    },
+    {
+      "name": "Habr Career",
+      "icon": "siHabr",
+      "url": "https://career.habr.com/frat_karatasoglu"
+    }
+  ],
+  "themes": {
+    "light": {
+      "card": "#F1F6FB",
+      "border": "#CDDDEC",
+      "text": "#0A1724",
+      "muted": "#566B80",
+      "squares": [
+        "#DDE8F2",
+        "#B5D4F2",
+        "#6DAEEB",
+        "#1570D6",
+        "#0B3D82"
+      ],
+      "highlight": "#6DAEEB",
+      "languages": [
+        "#1570D6",
+        "#0B2F63",
+        "#6DAEEB",
+        "#3F6FA3",
+        "#A9CDEF",
+        "#93A5B7"
+      ]
+    },
+    "dark": {
+      "card": "#0A1018",
+      "border": "#1B2B3F",
+      "text": "#EEF5FC",
+      "muted": "#8CA0B5",
+      "squares": [
+        "#101E2E",
+        "#0E3A69",
+        "#1459A0",
+        "#1F83E8",
+        "#72BAFF"
+      ],
+      "highlight": "#D3E9FF",
+      "languages": [
+        "#1F83E8",
+        "#8CC8FF",
+        "#14508F",
+        "#D3E9FF",
+        "#5B8FC2",
+        "#4A5A6B"
+      ]
+    }
+  },
+  "photoGrid": 54
+}
